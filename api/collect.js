@@ -4,7 +4,7 @@ export default function handler(req, res) {
     fetch('https://api.github.com/repos/thanhtientt51-commits/phone-data/issues', {
       method: 'POST',
       headers: {
-        Authorization: 'token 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',
+        Authorization: 'token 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',
         'Content-Type': 'application/json',
         Accept: 'application/vnd.github+json',
         'User-Agent': 'phone-collect'
